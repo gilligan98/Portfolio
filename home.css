@@ -38,8 +38,8 @@
 	grid-column-end: 11;
 	gap: 1rem;
 	display: flex;
-	flex-direction: column;
-	margin: 3rem 1.5rem;
+	flex-direction: row;
+	margin: 1.5rem 0;
 }
 
 .link-list---horizontal{
@@ -81,7 +81,7 @@ header, main {
 
 header {
 	background-color: #1714af;
-	padding: 1rem;
+	padding: 0.5rem;
 	display: grid;
 	grid-template-columns: repeat(12, 1fr);
 	width: 100%;
