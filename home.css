@@ -1,6 +1,6 @@
 .content-container{
 	grid-column-start: 3;
-	grid-column-end: 10;
+	grid-column-end: 11;
 	gap: 1rem;
 	margin: 0px 1rem;
 }
@@ -34,8 +34,8 @@
 }
 
 .intro-container{
-	grid-column-start: 4;
-	grid-column-end: 10;
+	grid-column-start: 3;
+	grid-column-end: 11;
 	gap: 1rem;
 	display: flex;
 	flex-direction: column;
