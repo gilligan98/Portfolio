@@ -80,8 +80,8 @@ header, main {
 }
 
 header {
-	background-color: #000;
-	padding: 1.5rem;
+	background-color: #1714af;
+	padding: 1rem;
 	display: grid;
 	grid-template-columns: repeat(12, 1fr);
 	width: 100%;
