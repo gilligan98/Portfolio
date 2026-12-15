@@ -65,6 +65,8 @@
 	color: #1714af;
 	text-decoration: none;
 	font-weight: 700;
+	grid-column-start: 3;
+	grid-column-end: 6;
 }
 
 body {
