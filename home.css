@@ -93,8 +93,8 @@ header {
 header h1{
 	color: #fff;
 	display:block;
-	grid-column-start: 4;
-	grid-column-end: 9;
+	grid-column-start: 3;
+	grid-column-end: 11;
 }
 
 main {
